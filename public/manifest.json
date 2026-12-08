@@ -1,0 +1,9 @@
+{
+  "short_name": "就活ナビ",
+  "name": "就活ナビ - AI就活パートナー",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#f5f6fa"
+}
