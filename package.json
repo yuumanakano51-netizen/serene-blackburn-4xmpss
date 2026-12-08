@@ -1,10 +1,10 @@
 {
-  "name": "react",
+  "name": "shukatsu-navi",
   "version": "1.0.0",
-  "description": "",
-  "keywords": [],
-  "main": "src/index.tsx",
+  "description": "自己分析・企業研究・ES/志望動機作成・AI模擬面接・選考管理をひとつにした就活アプリ",
+  "main": "src/index.js",
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-scripts": "^5.0.0"
@@ -12,6 +12,7 @@
   "devDependencies": {
     "@types/react": "19.0.0",
     "@types/react-dom": "19.0.0",
+    "ajv": "^8.20.0",
     "loader-utils": "3.2.1",
     "typescript": "5.7.2"
   },
@@ -21,5 +22,11 @@
     "test": "react-scripts test --env=jsdom",
     "eject": "react-scripts eject"
   },
-  "browserslist": [">0.2%", "not dead", "not ie <= 11", "not op_mini all"]
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not ie <= 11",
+    "not op_mini all"
+  ],
+  "homepage": "."
 }
